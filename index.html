@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TurboHockey is a 3D hockey game designed for people who are unable to play the real game, utilizing pose estimation for controls.">
+    <meta name="keywords" content="TurboHockey, 3D hockey, pose estimation, virtual hockey">
+    <title>TurboHockey</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #004080;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: #ffffff !important;
+        }
+
+        .carousel-item {
+            height: 60vh;
+            background-color: #333;
+            color: #fff;
+            position: relative;
+        }
+
+        .carousel-caption {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+        }
+
+        .section-padding {
+            padding: 60px 0;
+        }
+
+        .about-section {
+            background-color: #f0f8ff;
+        }
+
+        .app-showcase img {
+            width: 100%;
+            height: auto;
+        }
+
+        .app-showcase .col-md-4 {
+            padding: 15px;
+        }
+
+        .download-links img {
+            width: 150px;
+            height: auto;
+        }
+
+        .features-section .card {
+            margin: 15px;
+        }
+
+        .team-section .card {
+            margin: 15px;
+        }
+
+        .footer {
+            background-color: #004080;
+            color: #ffffff;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <a class="navbar-brand" href="#">
+            <img src="images/turbo.png" width="30" height="30" alt="TurboHockey Logo">
+            TurboHockey
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#app-showcase">App Showcase</a></li>
+                <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="#download">Download</a></li>
+                <li class="nav-item"><a class="nav-link" href="#team">Our Team</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Slider Section -->
+    <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/background.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Experience Virtual Hockey</h5>
+                    <p>Play hockey like never before with our 3D simulation.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/background.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Pose Estimation Controls</h5>
+                    <p>Control the game using advanced pose estimation technology.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/background.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Accessible for Everyone</h5>
+                    <p>Designed for those unable to play the real game.</p>
+                </div>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <h2 class="text-center">App Description</h2>
+            <p>TurboHockey is a revolutionary 3D hockey game designed for individuals who are unable to participate in the real sport. Utilizing cutting-edge pose estimation technology, TurboHockey allows players to control the game using their body movements, providing an immersive and interactive experience. The game is accessible to everyone, offering a virtual platform to enjoy the thrill of hockey without the physical constraints. Whether you're a seasoned player or new to the sport, TurboHockey offers a unique opportunity to engage with the game in a whole new way. With realistic graphics and responsive controls, players can enjoy a lifelike hockey experience from the comfort of their own home. TurboHockey is not just a game; it's a gateway to the world of hockey for those who may not have had the chance to play before.</p>
+        </div>
+    </section>
+
+    <!-- App Showcase Section -->
+    <section id="app-showcase" class="section-padding">
+        <div class="container">
+            <h2 class="text-center">App Showcase</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="app-showcase">
+                        <img src="images/app_images/turbo1.png" alt="App Screenshot 1">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="app-showcase">
+                        <img src="images/app_images/turbo2.png" alt="App Screenshot 2">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="app-showcase">
+                        <img src="images/app_images/turbo3.png" alt="App Screenshot 3">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Links Section -->
+    <section id="download" class="section-padding">
+        <div class="container">
+            <h2 class="text-center">Download Links</h2>
+            <div class="text-center">
+                <a href="https://skynse.itch.io/turbo-hockey">
+                    <img src="images/app_logo/itch-io-logo.png" alt="Itch.io Logo">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section section-padding">
+        <div class="container">
+            <h2 class="text-center">Key Features</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card text-center" style="background-color: #e0f7fa;">
+                        <div class="card-body">
+                            <i class="bi bi-controller" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">3D Simulation</h5>
+                            <p class="card-text">Experience a realistic 3D hockey game environment.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center" style="background-color: #ffe0b2;">
+                        <div class="card-body">
+                            <i class="bi bi-person" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">Pose Estimation</h5>
+                            <p class="card-text">Control the game using your body movements.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center" style="background-color: #c8e6c9;">
+                        <div class="card-body">
+                            <i class="bi bi-universal-access" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">Accessibility</h5>
+                            <p class="card-text">Designed for those unable to play the real game.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section section-padding">
+        <div class="container">
+            <h2 class="text-center">Our Team</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-4">
+                    <div class="card text-center" style="background-color: #f3e5f5;">
+                        <img src="images/person1.png" class="card-img-top" alt="Leo Tao">
+                        <div class="card-body">
+                            <h5 class="card-title">Leo Tao</h5>
+                            <p class="card-text">App Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> <a href="#" class="text-white">TurboHockey</a>. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
+```
